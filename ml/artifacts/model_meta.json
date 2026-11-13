@@ -1,0 +1,377 @@
+{
+  "trained_at": "2026-11-13T16:10:32+00:00",
+  "versions": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "data": {
+    "rows_in_file": 1460,
+    "rows_used": 1455,
+    "train_rows": 1164,
+    "test_rows": 291,
+    "seed": 42
+  },
+  "model": "ridge",
+  "features": [
+    {
+      "name": "OverallQual",
+      "label": "Overall quality (1 = very poor, 10 = excellent)",
+      "unit": "score",
+      "type": "number",
+      "integer": true,
+      "min": 1,
+      "max": 10,
+      "default": 6
+    },
+    {
+      "name": "OverallCond",
+      "label": "Overall condition (1 = very poor, 9 = excellent)",
+      "unit": "score",
+      "type": "number",
+      "integer": true,
+      "min": 1,
+      "max": 9,
+      "default": 5
+    },
+    {
+      "name": "GrLivArea",
+      "label": "Living area above ground",
+      "unit": "sq ft",
+      "type": "number",
+      "integer": true,
+      "min": 334,
+      "max": 3627,
+      "default": 1459
+    },
+    {
+      "name": "TotalBsmtSF",
+      "label": "Basement area (0 if none)",
+      "unit": "sq ft",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 3206,
+      "default": 991
+    },
+    {
+      "name": "LotArea",
+      "label": "Lot size",
+      "unit": "sq ft",
+      "type": "number",
+      "integer": true,
+      "min": 1300,
+      "max": 215245,
+      "default": 9464
+    },
+    {
+      "name": "GarageCars",
+      "label": "Garage capacity",
+      "unit": "cars",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 4,
+      "default": 2
+    },
+    {
+      "name": "YearBuilt",
+      "label": "Year built",
+      "unit": "year",
+      "type": "number",
+      "integer": true,
+      "min": 1872,
+      "max": 2010,
+      "default": 1972
+    },
+    {
+      "name": "YearRemodAdd",
+      "label": "Year of last remodel (same as built if never)",
+      "unit": "year",
+      "type": "number",
+      "integer": true,
+      "min": 1950,
+      "max": 2010,
+      "default": 1993
+    },
+    {
+      "name": "FullBath",
+      "label": "Full bathrooms above ground",
+      "unit": "count",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 3,
+      "default": 2
+    },
+    {
+      "name": "HalfBath",
+      "label": "Half bathrooms above ground",
+      "unit": "count",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 2,
+      "default": 0
+    },
+    {
+      "name": "BedroomAbvGr",
+      "label": "Bedrooms above ground",
+      "unit": "count",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 8,
+      "default": 3
+    },
+    {
+      "name": "Fireplaces",
+      "label": "Fireplaces",
+      "unit": "count",
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 3,
+      "default": 1
+    },
+    {
+      "name": "KitchenQual",
+      "label": "Kitchen quality",
+      "type": "choice",
+      "default": "TA",
+      "choices": [
+        {
+          "value": "Fa",
+          "label": "Fair"
+        },
+        {
+          "value": "TA",
+          "label": "Typical"
+        },
+        {
+          "value": "Gd",
+          "label": "Good"
+        },
+        {
+          "value": "Ex",
+          "label": "Excellent"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood",
+      "label": "Neighborhood",
+      "type": "choice",
+      "default": "NAmes",
+      "choices": [
+        {
+          "value": "Blmngtn",
+          "label": "Bloomington Heights"
+        },
+        {
+          "value": "Blueste",
+          "label": "Bluestem"
+        },
+        {
+          "value": "BrDale",
+          "label": "Briardale"
+        },
+        {
+          "value": "BrkSide",
+          "label": "Brookside"
+        },
+        {
+          "value": "ClearCr",
+          "label": "Clear Creek"
+        },
+        {
+          "value": "CollgCr",
+          "label": "College Creek"
+        },
+        {
+          "value": "Crawfor",
+          "label": "Crawford"
+        },
+        {
+          "value": "Edwards",
+          "label": "Edwards"
+        },
+        {
+          "value": "Gilbert",
+          "label": "Gilbert"
+        },
+        {
+          "value": "IDOTRR",
+          "label": "Iowa DOT and Rail Road"
+        },
+        {
+          "value": "MeadowV",
+          "label": "Meadow Village"
+        },
+        {
+          "value": "Mitchel",
+          "label": "Mitchell"
+        },
+        {
+          "value": "NAmes",
+          "label": "North Ames"
+        },
+        {
+          "value": "NPkVill",
+          "label": "Northpark Villa"
+        },
+        {
+          "value": "NWAmes",
+          "label": "Northwest Ames"
+        },
+        {
+          "value": "NoRidge",
+          "label": "Northridge"
+        },
+        {
+          "value": "NridgHt",
+          "label": "Northridge Heights"
+        },
+        {
+          "value": "OldTown",
+          "label": "Old Town"
+        },
+        {
+          "value": "SWISU",
+          "label": "South and West of Iowa State University"
+        },
+        {
+          "value": "Sawyer",
+          "label": "Sawyer"
+        },
+        {
+          "value": "SawyerW",
+          "label": "Sawyer West"
+        },
+        {
+          "value": "Somerst",
+          "label": "Somerset"
+        },
+        {
+          "value": "StoneBr",
+          "label": "Stone Brook"
+        },
+        {
+          "value": "Timber",
+          "label": "Timberland"
+        },
+        {
+          "value": "Veenker",
+          "label": "Veenker"
+        }
+      ]
+    },
+    {
+      "name": "BldgType",
+      "label": "Building type",
+      "type": "choice",
+      "default": "1Fam",
+      "choices": [
+        {
+          "value": "1Fam",
+          "label": "Single family"
+        },
+        {
+          "value": "2fmCon",
+          "label": "Two family conversion"
+        },
+        {
+          "value": "Duplex",
+          "label": "Duplex"
+        },
+        {
+          "value": "Twnhs",
+          "label": "Townhouse (inside unit)"
+        },
+        {
+          "value": "TwnhsE",
+          "label": "Townhouse (end unit)"
+        }
+      ]
+    },
+    {
+      "name": "CentralAir",
+      "label": "Central air conditioning",
+      "type": "choice",
+      "default": "Y",
+      "choices": [
+        {
+          "value": "N",
+          "label": "No"
+        },
+        {
+          "value": "Y",
+          "label": "Yes"
+        }
+      ]
+    }
+  ],
+  "interval": {
+    "level": 0.9,
+    "low_factor": 0.8273987616208592,
+    "high_factor": 1.1845819392263037,
+    "test_coverage": 0.8969072164948454
+  },
+  "metrics": {
+    "cv": {
+      "ridge": {
+        "rmse": 23655.798757438217,
+        "mae": 15771.508954972303,
+        "r2": 0.9002671891567826,
+        "median_abs_pct_error": 6.663805924898901
+      },
+      "lasso": {
+        "rmse": 23684.284966627845,
+        "mae": 15823.596706669221,
+        "r2": 0.9000268489080664,
+        "median_abs_pct_error": 6.643310004631905
+      },
+      "gradient_boosting": {
+        "rmse": 25491.909463427055,
+        "mae": 16500.916063705878,
+        "r2": 0.8841842670129432,
+        "median_abs_pct_error": 6.683019402345658
+      }
+    },
+    "test": {
+      "rmse": 23899.80124136513,
+      "mae": 15204.533557361185,
+      "r2": 0.917865558560843,
+      "median_abs_pct_error": 6.29965708120441
+    },
+    "test_median_baseline": {
+      "rmse": 84483.77308430382,
+      "mae": 58434.97250859107,
+      "r2": -0.026321276801413607,
+      "median_abs_pct_error": 26.150000000000002
+    }
+  },
+  "morty": {
+    "inputs": {
+      "OverallQual": 5.0,
+      "OverallCond": 5.0,
+      "GrLivArea": 1362.0,
+      "TotalBsmtSF": 796.0,
+      "LotArea": 14115.0,
+      "GarageCars": 2.0,
+      "YearBuilt": 1993.0,
+      "YearRemodAdd": 1995.0,
+      "FullBath": 1.0,
+      "HalfBath": 1.0,
+      "BedroomAbvGr": 1.0,
+      "Fireplaces": 0.0,
+      "KitchenQual": "TA",
+      "Neighborhood": "Mitchel",
+      "BldgType": "1Fam",
+      "CentralAir": "Y"
+    },
+    "predicted": 163515.21353653847,
+    "actual": 143000.0
+  }
+}

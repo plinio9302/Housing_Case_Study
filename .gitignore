@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# The fitted model is a pickle tied to your library versions.
+# Rebuild it with: python -m ml.train
+ml/artifacts/model.joblib
+
+# Node
+web/node_modules/
+web/.next/
+web/next-env.d.ts
